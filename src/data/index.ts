@@ -12,6 +12,7 @@ import tokyo2025 from './videos/tokyo-2025.json';
 import colombia2026 from './videos/colombia-2026.json';
 import fez2025 from './videos/fez-2025.json';
 import newYork2026 from './videos/new-york-2026.json';
+import china2026 from './videos/china-2026.json';
 
 
 export interface Video {
@@ -53,6 +54,7 @@ export const allVideos: Video[] = [
   fez2025,
   colombia2026,
   newYork2026,
+  china2026,
 ];
 
 // Sorted by date (newest first)

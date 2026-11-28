@@ -1,0 +1,42 @@
+{
+  "id": "china-2026",
+  "title": "China | 2026",
+  "slug": "china-2026",
+  "youtubeId": "RKUluvJgaHg",
+  "description": "A trip with my dad to Shanghai and Chongqing to see the modern world.",
+  "metadata": {
+    "country": "China",
+    "region": "Shanghai & Chongqing",
+    "places": [
+      "Shanghai",
+      "Chongqing"
+    ],
+    "date": "2026-09-11",
+    "coordinates": [
+      31.2304,
+      121.4737
+    ],
+    "camera": "Panasonic S9",
+    "gear": "Panasonic 24-60 f/2.8",
+    "music": {
+      "artist": "Ben Howard",
+      "title": "Keep Your Head Up",
+      "spotify": "https://open.spotify.com/track/5fpEDGQX0Ah3utGnFYulQZ",
+      "youtube": "https://www.youtube.com/watch?v=ADP65wbBUpc"
+    }
+  },
+  "stills": [
+    "/images/stills/china-2026/china-2026-stills-01.webp",
+    "/images/stills/china-2026/china-2026-stills-02.webp",
+    "/images/stills/china-2026/china-2026-stills-03.webp",
+    "/images/stills/china-2026/china-2026-stills-04.webp",
+    "/images/stills/china-2026/china-2026-stills-05.webp",
+    "/images/stills/china-2026/china-2026-stills-06.webp",
+    "/images/stills/china-2026/china-2026-stills-07.webp",
+    "/images/stills/china-2026/china-2026-stills-08.webp",
+    "/images/stills/china-2026/china-2026-stills-09.webp",
+    "/images/stills/china-2026/china-2026-stills-10.webp",
+    "/images/stills/china-2026/china-2026-stills-11.webp",
+    "/images/stills/china-2026/china-2026-stills-12.webp"
+  ]
+}
